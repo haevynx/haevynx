@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h2 align="center">Nguyễn Vũ Đăng Hải · Haevynx</h2>
+<h2 align="center">Haevynx</h2>
 
 <p align="center">
   <strong>Mobile &amp; Full-Stack Engineer</strong> · Hanoi, Vietnam
